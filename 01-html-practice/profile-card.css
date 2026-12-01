@@ -1,104 +1,101 @@
-
-/* 1. Basic page styling */
+/* Shared sizing rule makes component dimensions easier to understand. */
 * {
     box-sizing: border-box;
 }
 
 body {
+    min-height: 100vh; /* At least the full height of the browser window. */
     margin: 0;
-    min-height: 100vh;
-    display: flex;
+    padding: 24px;
+    display: flex; /* Flexbox centres the card horizontally and vertically. */
     justify-content: center;
     align-items: center;
-    padding: 24px;
-    background: #f2f5fa;
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     color: #172033;
+    background: #f2f5fa;
 }
 
-/* 2. Profile card */
 .profile-card {
     width: 100%;
-    max-width: 430px;
-    padding: 35px 28px;
+    max-width: 440px; /* The card can shrink but will not grow beyond this width. */
+    padding: 34px 28px;
     text-align: center;
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 18px;
     box-shadow: 0 12px 35px rgba(23, 32, 51, 0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-/* 3. Card hover effect */
+/* A subtle hover state gives feedback on pointer devices. */
 .profile-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 18px 40px rgba(23, 32, 51, 0.14);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(23, 32, 51, 0.13);
 }
 
-/* 4. Text-based avatar */
 .profile-avatar {
-    width: 90px;
-    height: 90px;
-    margin: 0 auto 20px;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 18px;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #155eef, #176b3a);
     color: #ffffff;
-    font-size: 30px;
-    font-weight: bold;
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #155eef, #16734b);
+    border-radius: 50%;
 }
 
-/* 5. Name and role */
 .profile-card h1 {
-    margin: 0 0 10px;
+    margin: 0 0 8px;
     font-size: 28px;
 }
 
-.profile-card h2 {
+.profile-role {
     margin: 0 0 18px;
     color: #155eef;
-    font-size: 16px;
-    font-weight: 600;
+    font-weight: 700;
 }
 
-/* 6. Description */
 .profile-description {
-    margin-bottom: 24px;
     color: #526078;
-    font-size: 15px;
     line-height: 1.7;
 }
 
-/* 7. Skill badges */
-.skills {
+.skills-heading {
+    margin-top: 24px;
+    font-size: 16px;
+}
+
+.skills-list {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 28px;
+    flex-wrap: wrap; /* Allows badges to move to another line on small screens. */
+    gap: 9px;
+    margin: 14px 0 26px;
+    padding: 0;
+    list-style: none;
 }
 
-.skills span {
-    padding: 8px 12px;
-    border-radius: 20px;
-    background: #edf4ff;
+.skills-list li {
+    padding: 7px 12px;
     color: #155eef;
     font-size: 13px;
-    font-weight: bold;
+    font-weight: 700;
+    background: #edf4ff;
+    border-radius: 20px;
 }
 
-/* 8. GitHub link button */
 .github-button {
     display: inline-block;
-    padding: 12px 22px;
-    border-radius: 8px;
-    background: #155eef;
+    padding: 12px 20px;
     color: #ffffff;
-    font-weight: bold;
+    font-weight: 700;
     text-decoration: none;
-    transition: background 0.3s ease, transform 0.3s ease;
+    background: #155eef;
+    border-radius: 8px;
+    transition: background-color 180ms ease, transform 180ms ease;
 }
 
 .github-button:hover {
@@ -106,7 +103,21 @@ body {
     transform: translateY(-2px);
 }
 
-/* 9. Mobile adjustments */
+.github-button:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+}
+
+/* Respect users who request less motion in their device settings. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
 @media (max-width: 480px) {
     .profile-card {
         padding: 28px 20px;

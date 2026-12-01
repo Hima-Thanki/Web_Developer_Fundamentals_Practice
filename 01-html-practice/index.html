@@ -1,67 +1,83 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Character encoding prevents text characters from being misread. -->
     <meta charset="UTF-8">
+
+    <!-- Makes the layout use the device width on phones and tablets. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First HTML Page</title>
+
+    <!-- A short description can be used by search engines in results. -->
+    <meta name="description" content="A beginner-friendly webpage for practising HTML and CSS fundamentals.">
+
+    <!-- The title appears in the browser tab and is important for usability. -->
+    <title>My First HTML Practice Page</title>
+
+    <!-- Connect this HTML file to its external stylesheet. -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1 id="main-title">Welcome to My HTML Course</h1>
-        <p class="highlight">I am learning HTML and CSS through practical projects.</p>
+    <!-- The header introduces the page. -->
+    <header class="page-header">
+        <h1 id="main-title">Welcome to My HTML Practice</h1>
+        <p class="highlight">I am learning web development by reading, writing and testing code.</p>
     </header>
 
-    <main>
-        <section>
-            <h2>About Me</h2>
-            <p>I am building my skills in web development
-                through practical coding projects.</p>
+    <!-- main contains the primary content of this page. -->
+    <main class="page-content">
+        <section aria-labelledby="about-heading">
+            <h2 id="about-heading">About This Page</h2>
+            <p>This page is a practice area for learning how HTML elements describe content.</p>
         </section>
 
-        <section>
-            <h2>My Learning Goals</h2>
+        <section aria-labelledby="goals-heading">
+            <h2 id="goals-heading">My Learning Goals</h2>
+            <!-- Use ul when the order of list items does not matter. -->
             <ul>
-                <li>Learn HTML page structures</li>
-                <li>Practise CSS styling</li>
-                <li>Understand JavaScript</li>
-                <li>Build responsive websites</li>
+                <li>Understand HTML document structure.</li>
+                <li>Style pages with CSS.</li>
+                <li>Make pages responsive on different screen sizes.</li>
+                <li>Add interaction with JavaScript.</li>
             </ul>
         </section>
 
-        <section>
-            <h2>Useful Resource</h2>
+        <section aria-labelledby="resource-heading">
+            <h2 id="resource-heading">Useful Learning Resource</h2>
             <p>
                 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-                    Learn HTML on MDN
+                    Read the HTML guide on MDN
                 </a>
             </p>
         </section>
-        <section class="flexbox-practice">
-            <h2>Learning Flexbox</h2>
+
+        <!-- These cards are included to demonstrate CSS Flexbox. -->
+        <section aria-labelledby="flex-heading">
+            <h2 id="flex-heading">Flexbox Practice</h2>
+            <p>Flexbox is useful for arranging items in one direction: a row or a column.</p>
             <div class="flex-container">
                 <div class="flex-item">HTML</div>
                 <div class="flex-item">CSS</div>
                 <div class="flex-item">JavaScript</div>
             </div>
         </section>
-        <section class="grid-practice">
-            <h2>Learning CSS Grid</h2>
+
+        <!-- These cards demonstrate a two-dimensional CSS Grid layout. -->
+        <section aria-labelledby="grid-heading">
+            <h2 id="grid-heading">CSS Grid Practice</h2>
+            <p>Grid is useful when a layout needs rows and columns.</p>
             <div class="grid-container">
                 <div class="grid-item">HTML</div>
                 <div class="grid-item">CSS</div>
                 <div class="grid-item">JavaScript</div>
                 <div class="grid-item">React</div>
-                <div class="grid-item">PHP</div>
-                <div class="grid-item">MySQL</div>
+                <div class="grid-item">Node.js</div>
+                <div class="grid-item">PostgreSQL</div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>My Web Foundations Practice | 2026</p>
+    <footer class="page-footer">
+        <p>Web Developer Fundamentals Practice · 2026</p>
     </footer>
-   
 </body>
 </html>

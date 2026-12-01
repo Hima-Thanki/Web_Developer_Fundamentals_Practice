@@ -1,43 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple developer profile card built with HTML and CSS.">
     <title>Developer Profile Card</title>
     <link rel="stylesheet" href="profile-card.css">
 </head>
 <body>
-
+    <!-- main identifies the central content of this standalone page. -->
     <main class="profile-card">
-        <div class="profile-avatar">HT</div>
+        <!-- This text avatar avoids relying on an external image. -->
+        <div class="profile-avatar" aria-label="H T initials">HT</div>
 
         <h1>Hima Thanki</h1>
-        <h2>Web Developer & Graphic Designer</h2>
+        <p class="profile-role">Web Developer · UI/UX Enthusiast</p>
 
         <p class="profile-description">
-            I am learning full-stack web development, e-commerce,
-            UI/UX design, and modern web technologies through
-            hands-on projects.
+            I am learning full-stack web development and modern web technologies
+            through practical exercises and personal projects.
         </p>
 
-        <div class="skills">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>React</span>
-        </div>
+        <!-- A list is more meaningful than a collection of unrelated spans. -->
+        <h2 class="skills-heading">Technologies I am practising</h2>
+        <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+        </ul>
 
-        <a
-            class="github-button"
-            href="https://github.com/Hima-Thanki"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            Visit My GitHub
+        <!-- rel="noopener noreferrer" protects the page when opening a new tab. -->
+        <a class="github-button"
+           href="https://github.com/Hima-Thanki"
+           target="_blank"
+           rel="noopener noreferrer">
+            Visit my GitHub profile
         </a>
     </main>
-
 </body>
 </html>
-

@@ -1,180 +1,152 @@
+/*
+ * This stylesheet belongs to index.html.
+ * CSS controls how HTML content looks; it does not change the meaning of the content.
+ */
 
-/* Basic page styles */
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 24px;
-    background-color: #f4f7fb;
-    color: #172033;
-    line-height: 1.6;
+/* Apply predictable sizing: width includes padding and border. */
+* {
+    box-sizing: border-box;
 }
 
-/* Header styling */
-header {
-    max-width: 1200px;
-    margin: 0 auto 24px;
+/* Set shared page defaults. */
+body {
+    margin: 0; /* Browsers add a default body margin; remove it for full control. */
+    padding: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6; /* Improves readability by adding space between text lines. */
+    color: #172033;
+    background-color: #f3f6fb;
+}
+
+/* Keep the header and main content aligned and prevent very wide text lines. */
+.page-header,
+.page-content,
+.page-footer {
+    width: 100%;
+    max-width: 1100px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.page-header {
+    margin-bottom: 24px;
     padding: 28px;
-    background-color: #155eef;
-    color: white;
+    color: #ffffff;
+    background-color: #174ea6;
     border-radius: 12px;
 }
 
-/* Main content */
-main {
-    max-width: 1200px;
-    margin: 0 auto;
+.page-header h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+/* Class selectors start with a dot and can be reused. */
+.highlight {
+    margin-bottom: 0;
+    padding: 16px;
+    color: #14532d;
+    background-color: #e8f7ee;
+    border: 2px solid #86c99e;
+    border-radius: 8px;
 }
 
 section {
     margin-bottom: 20px;
     padding: 24px;
-    background-color: white;
+    background-color: #ffffff;
+    border: 1px solid #e3e8f0;
     border-radius: 12px;
 }
 
-/* Headings */
-h1 {
-    margin-top: 0;
-}
-
 h2 {
-    color: #155eef;
+    margin-top: 0;
+    color: #174ea6;
 }
 
-/* Links */
 a {
-    color: #155eef;
-    text-decoration: none;
+    color: #174ea6;
 }
 
 a:hover {
-    text-decoration: underline;
+    text-decoration-thickness: 2px;
 }
 
-/* Footer */
-footer {
-    margin-top: 24px;
-    text-align: center;
-    color: #5b6475;
+/* Visible keyboard focus helps people who navigate without a mouse. */
+a:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
 }
 
-/* Responsive styling for small screens */
-@media (max-width: 600px) {
-    body {
-        padding: 12px;
-    }
-
-    header,
-    section {
-        padding: 18px;
-    }
-}
-
-/* Element selector */
-h1 {
-    font-family: sans-serif;
-}
-
-/* CSS Box Model Practice */
-.highlight {
-    background-color: #e8f7ee;
-    color: #176b3a;
-
-    padding: 20px;
-    border: 2px solid #176b3a;
-    margin: 30px 0;
-
-    border-radius: 8px;
-}
-
-/* ID selector */
-#main-title {
-    text-align: center;
-}
-/* Flexbox Practice */
-.flexbox-practice {
-    margin-top: 40px;
-}
-
+/* FLEXBOX: display:flex places direct children along a main axis. */
 .flex-container {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    padding: 20px;
-    background-color: #f2f5fa;
+    align-items: stretch;
+    gap: 12px;
+    padding: 16px;
+    background-color: #f1f5fb;
     border-radius: 10px;
 }
 
 .flex-item {
-    flex: 1;
-    padding: 20px;
+    flex: 1; /* Each item shares the available row space. */
+    padding: 18px 12px;
+    color: #ffffff;
     text-align: center;
-    background-color: #155eef;
-    color: white;
+    font-weight: 700;
+    background-color: #174ea6;
     border-radius: 8px;
-    font-weight: bold;
-}
-/* CSS Grid Practice */
-.grid-practice {
-    margin-top: 40px;
 }
 
+/* GRID: repeat(3, 1fr) creates three equal-width columns. */
 .grid-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    padding: 20px;
-    background-color: #f2f5fa;
-    border-radius: 10px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
 }
 
 .grid-item {
-    padding: 25px 10px;
+    padding: 20px 12px;
+    color: #ffffff;
     text-align: center;
-    background-color: #176b3a;
-    color: white;
+    font-weight: 700;
+    background-color: #16734b;
     border-radius: 8px;
-    font-weight: bold;
 }
 
-/* Responsive Design Practice */
+.page-footer {
+    padding: 12px;
+    color: #596579;
+    text-align: center;
+}
 
-/* Tablet screens */
+/* Tablet: reduce spacing and use two grid columns. */
 @media (max-width: 768px) {
-    .flex-container {
-        flex-wrap: wrap;
+    body {
+        padding: 16px;
     }
 
     .grid-container {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-/* Mobile screens */
-@media (max-width: 480px) {
+/* Mobile: stack Flexbox items and Grid cards vertically. */
+@media (max-width: 520px) {
+    body {
+        padding: 12px;
+    }
+
+    .page-header,
+    section {
+        padding: 18px;
+    }
+
+    .flex-container {
+        flex-direction: column;
+    }
+
     .grid-container {
         grid-template-columns: 1fr;
     }
-
-    .flex-item {
-        flex-basis: 100%;
-    }
-
-    .grid-item {
-        padding: 18px 10px;
-    }
-}
-/* Hover Effects and Transitions */
-
-.flex-item,
-.grid-item {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.flex-item:hover,
-.grid-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
-    cursor: pointer;
 }

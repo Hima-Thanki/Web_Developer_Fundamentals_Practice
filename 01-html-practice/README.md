@@ -1,46 +1,33 @@
-# HTML Practice
+# 01 — HTML Practice
 
-This folder contains my hands-on practice with HTML5, from basic page structure to semantic HTML and accessible web content.
+HTML (HyperText Markup Language) describes the **structure and meaning** of a webpage. It tells the browser which content is a heading, paragraph, link, list, form or navigation area. CSS controls presentation; JavaScript adds behaviour.
 
-## Learning Objectives
+## Files
 
-- Understand how HTML documents are structured.
-- Use headings, paragraphs, links, and images.
-- Create ordered and unordered lists.
-- Build tables and forms.
-- Use semantic HTML elements.
-- Follow basic accessibility and SEO practices.
-
-## Topics Covered
-
-| Topic | Description |
+| File | What it teaches |
 |---|---|
-| Introduction | What HTML is and how it works |
-| Document Structure | DOCTYPE, html, head, and body |
-| Text Elements | Headings, paragraphs, and emphasis |
-| Links and Images | Navigation, hyperlinks, and images |
-| Lists and Tables | Organizing content and data |
-| Forms | Inputs, labels, and buttons |
-| Semantic HTML | Header, nav, main, section, and footer |
-| Accessibility | Writing meaningful and accessible markup |
-| SEO Basics | Page titles and metadata |
+| `index.html` | Document structure, headings, paragraphs, links, lists and semantic sections |
+| `profile-card.html` | A small semantic profile-card page |
+| `profile-card.css` | Styling used only by the profile card |
+| `style.css` | Styling for the main HTML practice page, including Flexbox and Grid examples |
 
-## Practice Files
+## Important concepts
 
-- `index.html` — My first HTML webpage, styled using CSS.
+- `<!DOCTYPE html>` tells the browser to use modern HTML.
+- `<html lang="en">` identifies the page language.
+- `<head>` contains page metadata and linked resources; `<body>` contains visible page content.
+- Semantic elements such as `header`, `nav`, `main`, `section` and `footer` describe the role of content.
+- An `id` should identify one unique element. A `class` can be reused on multiple elements.
+- Use descriptive link text and meaningful heading order.
 
-## Practice Goals
+## Practise
 
-- Write clean, readable HTML.
-- Understand the purpose of each HTML element.
-- Build accessible, well-structured webpages.
-- Practise by modifying examples and creating small pages.
+1. Change the page title and the main heading.
+2. Add another learning goal to the list.
+3. Add a new resource link with descriptive link text.
+4. Add an `article` section and explain one HTML element.
+5. In the profile card, add another skill badge.
 
-## Learning Resources
+## Learning resource
 
-- [MDN HTML Guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)
-- [W3Schools HTML Tutorial](https://www.w3schools.com/html/)
-
-## Progress
-
-This folder will be updated as I complete more HTML lessons and exercises.
+[MDN — HTML: Structuring the web](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)
