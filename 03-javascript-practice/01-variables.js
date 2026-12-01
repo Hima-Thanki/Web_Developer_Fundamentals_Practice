@@ -1,251 +1,200 @@
-
 /*
-  JavaScript Practice - 01
-  Topic: Variables
-*/
+ * JAVASCRIPT FUNDAMENTALS
+ * Open index.html in a browser, then open Developer Tools → Console.
+ * Each section introduces one concept and prints an example result.
+ */
 
-// 1. Using let
+// 1. VARIABLES -------------------------------------------------------------
+// const: use when you do not plan to assign a different value to the variable.
+const learnerName = "Hima";
 
-let city = "USA";
-let name = "Dina";        // String
-let age = 20;             // Number
-let isDeveloper = true;   // Boolean
-let xyz;                 // Undefined
+// let: use when the variable needs to be reassigned later.
+let currentLesson = "JavaScript basics";
+currentLesson = "JavaScript fundamentals";
 
-// 2. Using const
-const country = "India";
+console.log("1. Variables");
+console.log("Learner:", learnerName);
+console.log("Current lesson:", currentLesson);
 
-// 3. Display values in the console
-console.log("My name is:", name);
-console.log("My age is:", age);
-console.log("My country is:", country);
-console.log("Live in :", city);
+// 2. DATA TYPES ------------------------------------------------------------
+// JavaScript has primitive types such as string, number, boolean, undefined,
+// null, bigint and symbol. Arrays and objects are reference types.
+const fullName = "Hima Thanki";          // string
+const age = 25;                          // number (example value)
+const isLearning = true;                 // boolean
+let middleName;                          // undefined: declared but no value assigned
+const selectedCourse = null;             // null: intentionally empty
+const learningTopics = ["HTML", "CSS"]; // array
+const learner = { name: "Hima", role: "Web Developer" }; // object
 
-console.log(typeof name);
-console.log(typeof age);
-console.log(typeof isDeveloper);
-console.log(typeof xyz);
+console.log("2. Data types");
+console.log(typeof fullName, fullName);
+console.log(typeof age, age);
+console.log(typeof isLearning, isLearning);
+console.log(typeof middleName, middleName);
+console.log("Null value:", selectedCourse);
+console.log("Array:", learningTopics);
+console.log("Object:", learner);
 
-// 4. Update a variable declared with let
-age = 25;
-console.log("Updated age:", age);
+// 3. OPERATORS -------------------------------------------------------------
+const firstNumber = 12;
+const secondNumber = 4;
 
+console.log("3. Operators");
+console.log("Addition:", firstNumber + secondNumber);
+console.log("Subtraction:", firstNumber - secondNumber);
+console.log("Multiplication:", firstNumber * secondNumber);
+console.log("Division:", firstNumber / secondNumber);
+console.log("Remainder:", firstNumber % secondNumber);
+console.log("Strict equality:", firstNumber === secondNumber);
+console.log("Greater than:", firstNumber > secondNumber);
+console.log("Logical AND:", firstNumber > 10 && secondNumber < 10);
 
-console.log("--- JavaScript Operators ---");
+// 4. CONDITIONALS ----------------------------------------------------------
+// if / else runs different code depending on whether a condition is true.
+const testScore = 78;
 
-// Arithmetic operators
-let a = 20;
-let b = 6;
-
-console.log("Addition:", a + b);
-console.log("Subtraction:", a - b);
-console.log("Multiplication:", a * b);
-console.log("Division:", a / b);
-console.log("Remainder:", a % b);
-
-// Comparison operators
-console.log("Is a greater than b?", a > b);
-console.log("Are a and b equal?", a === b);
-console.log("a is less than or equal to b?", a <= b);
-
-// Logical operators
-console.log("Both conditions true:", a > 5 && b < 5);
-console.log("At least one condition true:", a < 5 || b < 5);
-console.log("Reverse true to false:", !true);
-
-
-console.log("--- JavaScript Conditions ---");
-
-let marks = 75;
-
-if (marks >= 90) {
-    console.log("Grade A");
-} else if (marks >= 75) {
-    console.log("Grade B");
-} else if (marks >= 50) {
-    console.log("Grade C");
+console.log("4. Conditions");
+if (testScore >= 90) {
+    console.log("Grade: A");
+} else if (testScore >= 75) {
+    console.log("Grade: B");
+} else if (testScore >= 50) {
+    console.log("Grade: C");
 } else {
-    console.log("You need to improve");
+    console.log("More practice is needed.");
 }
 
-
-console.log("--- For Loop ---");
-
-for (let i = 1; i <= 5; i++) {
-    console.log("Number:", i);
+// switch is useful when comparing one value against several known options.
+const day = "Monday";
+switch (day) {
+    case "Monday":
+        console.log("Start of the working week.");
+        break; // Prevents execution from continuing into the next case.
+    case "Friday":
+        console.log("End of the working week.");
+        break;
+    default:
+        console.log("Another day of the week.");
 }
 
+// 5. LOOPS -----------------------------------------------------------------
+console.log("5. Loops");
 
-console.log("--- While Loop ---");
-
-let count = 1;
-
-while (count <= 3) {
-    console.log("Count:", count);
-    count++;
+// A for loop is useful when you know how many repetitions you need.
+for (let number = 1; number <= 3; number++) {
+    console.log("For loop number:", number);
 }
 
-
-console.log("--- JavaScript Functions ---");
-
-// 1. Create a function
-function greet() {
-    console.log("Hello, Hima!");
+// A while loop repeats while its condition remains true.
+let counter = 1;
+while (counter <= 3) {
+    console.log("While loop count:", counter);
+    counter++; // Update the counter so the loop eventually ends.
 }
 
-// 2. Call the function
-greet();
-greet();
+// 6. FUNCTIONS -------------------------------------------------------------
+console.log("6. Functions");
 
-// 3. Function with parameters
+// This function has no parameters and does not return a value.
+function sayHello() {
+    console.log("Hello! Keep practising JavaScript.");
+}
+sayHello(); // Calling a function runs its instructions.
+
+// Parameters let a function work with different input values.
 function greetUser(name) {
-    console.log("Hello, " + name + "!");
+    return `Hello, ${name}!`;
 }
+console.log(greetUser("Hima"));
 
-greetUser("Hima");
-greetUser("xyz");
-
-// 4. Function that returns a value
-function add(a, b) {
+// A return value can be stored and used by other code.
+function addNumbers(a, b) {
     return a + b;
 }
+const sum = addNumbers(10, 5);
+console.log("Sum:", sum);
 
-let result = add(10, 5);
-console.log("Addition result:", result);
+// Arrow functions are a shorter function syntax introduced in ES6.
+const multiplyNumbers = (a, b) => a * b;
+console.log("Multiplication:", multiplyNumbers(6, 4));
 
+// 7. ARRAYS ----------------------------------------------------------------
+console.log("7. Arrays");
+const skills = ["HTML", "CSS", "JavaScript"];
 
-console.log("--- JavaScript Arrays ---");
+console.log("All skills:", skills);
+console.log("First item (index 0):", skills[0]);
+console.log("Number of items:", skills.length);
 
-let skills = ["HTML", "CSS", "JavaScript", "PHP"];
+skills.push("React"); // push adds an item to the end of an array.
+console.log("After push:", skills);
 
-// Display the entire array
-console.log(skills);
+// forEach runs a callback once for each array item.
+skills.forEach((skill) => {
+    console.log("Practising:", skill);
+});
 
-// Access individual items (index starts at 0)
-console.log("First skill:", skills[0]);
-console.log("Second skill:", skills[1]);
+// map creates a NEW array by transforming each original item.
+const upperCaseSkills = skills.map((skill) => skill.toUpperCase());
+console.log("Uppercase skills:", upperCaseSkills);
 
-// Add a new item
-skills.push("React");
+// filter creates a NEW array containing only items that pass the condition.
+const longSkillNames = skills.filter((skill) => skill.length > 5);
+console.log("Skill names longer than five characters:", longSkillNames);
 
-// Check the updated array
-console.log("Updated skills:", skills);
-
-// Check the number of items
-console.log("Total skills:", skills.length);
-
-
-console.log("--- JavaScript Objects ---");
-
-let developer = {
+// 8. OBJECTS ---------------------------------------------------------------
+console.log("8. Objects");
+const developer = {
     name: "Hima",
-    age: 20,
-    city: "Dubai",
-    role: "Web Developer"
+    role: "Web Developer",
+    location: "Dubai",
+    isLearning: true
 };
 
-// Access object properties
-console.log("Name:", developer.name);
-console.log("City:", developer.city);
+// Read object properties using dot notation.
+console.log("Developer name:", developer.name);
+console.log("Developer role:", developer.role);
 
-// Update a property
-developer.role = "Full-Stack Developer";
-
-// Add a property
-developer.country = "India";
-
+// Update an existing property and add a new property.
+developer.role = "Full-Stack Developer (learning)";
+developer.country = "United Arab Emirates";
 console.log("Updated developer:", developer);
 
+// 9. TEMPLATE LITERALS -----------------------------------------------------
+// Backticks allow variables and expressions to be inserted with ${...}.
+const productName = "Notebook";
+const productPrice = 15;
+const productQuantity = 3;
+const totalPrice = productPrice * productQuantity;
 
-console.log("--- JavaScript Array Methods ---");
+console.log("9. Template literals");
+console.log(`I bought ${productQuantity} ${productName}(s). Total: AED ${totalPrice}.`);
 
-let prices = [100, 200, 300, 400];
+// 10. DESTRUCTURING AND SPREAD ---------------------------------------------
+console.log("10. Destructuring and spread");
 
-// 1. forEach(): perform an action for each item
-prices.forEach(function(price) {
-    console.log("AED ", price);
-});
+// Array destructuring assigns array items to separate variables by position.
+const [firstSkill, secondSkill] = skills;
+console.log("First two skills:", firstSkill, secondSkill);
 
-// 2. map(): create a new array by changing each item
-let discountedPrices = prices.map(function(price) {
-    return price + 10;
-});
+// Object destructuring reads selected properties into variables.
+const { name: developerName, location } = developer;
+console.log("Name and location:", developerName, location);
 
-console.log("Discounted prices:", discountedPrices);
+// The spread operator (...) copies array items into a new array.
+const additionalSkills = ["Git", "REST APIs"];
+const allSkills = [...skills, ...additionalSkills];
+console.log("Combined skills:", allSkills);
 
-// 3. filter(): select items matching a condition
-let expensivePrices = prices.filter(function(price) {
-    return price > 300;
-});
+// 11. ERROR HANDLING -------------------------------------------------------
+// try/catch lets a program respond to an error instead of stopping silently.
+console.log("11. Error handling");
+try {
+    const parsedValue = JSON.parse('{"topic":"JavaScript"}');
+    console.log("Parsed JSON:", parsedValue);
+} catch (error) {
+    console.error("Could not parse JSON:", error.message);
+}
 
-console.log("Prices 250 and above:", expensivePrices);
-
-const add2 = (a,b) => a + b;
-console.log(add2(15,5));
-
-const multiply2 = (a,b) => a * b;
-console.log(multiply2(10,3));
-
-const square = (n) => n * n;
-console.log(square(8));
-
-const product = "Laptop";
-const price = 2500;
-const quantity = 2;
-
-console.log(`I bought ${quantity} ${product}(s) for AED ${price} each.
-Total price: AED ${price * quantity}`);
-
-// Task A - Array destructuring
-
-const skills = ["HTML","CSS","JavaScript"];
-
-const[firstSkill,secondSkill,thirdSkill] = skills;
-console.log(`First skill: ${firstSkill} ,Second skill ${secondSkill}`);
-
-// Task B - Object destructuring
-
-const developer = {
-  name : "Hima",
-  role : "Web Developer",
-  experience : 3
-};
-
-const{name,role,experience} = developer;
-console.log(`Name ${name} ,Role ${role},Experience ${experience}`);
-
-// Spread operator (...)
-
-const frontend = ["HTML", "CSS"];
-
-const fullStack = [...frontend, "JavaScript", "PHP"];
-
-console.log(fullStack);
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+// END: open the browser console and review each section's output.

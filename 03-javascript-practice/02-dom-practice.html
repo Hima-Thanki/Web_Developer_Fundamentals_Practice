@@ -1,27 +1,71 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JavaScript DOM Practice</title>
+    <style>
+        /* Small amount of CSS keeps attention on the JavaScript exercise. */
+        body {
+            max-width: 680px;
+            margin: 50px auto;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #172033;
+            background: #f3f6fb;
+        }
+
+        main {
+            padding: 24px;
+            background: #ffffff;
+            border-radius: 12px;
+        }
+
+        button {
+            padding: 10px 16px;
+            color: #ffffff;
+            background: #174ea6;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:focus-visible {
+            outline: 3px solid #f59e0b;
+            outline-offset: 3px;
+        }
+    </style>
 </head>
 <body>
-    <h1 id="heading">Welcome to JavaScript</h1>
-
-    <p id="message">Click the button to change this message.</p>
-
-    <button id="changeButton">Change Message</button>
+    <main>
+        <h1 id="heading">Welcome to JavaScript</h1>
+        <p id="message">Click the button to change this message.</p>
+        <button id="changeButton" type="button">Change Message</button>
+        <button id="resetButton" type="button">Reset</button>
+    </main>
 
     <script>
+        // 1. SELECT: find the HTML elements by their unique IDs.
+        // The text inside getElementById must exactly match the HTML id.
         const heading = document.getElementById("heading");
-        const message = document.getElementById("messages");
-        const button = document.getElementById("changeButton");
+        const message = document.getElementById("message");
+        const changeButton = document.getElementById("changeButton");
+        const resetButton = document.getElementById("resetButton");
 
-        button.addEventListener("click", function() {
+        // 2. LISTEN: addEventListener waits for a user action.
+        changeButton.addEventListener("click", function () {
+            // 3. UPDATE: textContent changes text without interpreting it as HTML.
             heading.textContent = "DOM Manipulation!";
-            message.textContent = "You changed this webpage using JavaScript.";
-            heading.style.color = "green";
+            message.textContent = "JavaScript selected and updated these page elements.";
+            heading.style.color = "#16734b";
+        });
+
+        // A second event demonstrates returning the page to its original state.
+        resetButton.addEventListener("click", function () {
+            heading.textContent = "Welcome to JavaScript";
+            message.textContent = "Click the button to change this message.";
+            heading.style.color = ""; // Empty string removes the inline colour override.
         });
     </script>
 </body>

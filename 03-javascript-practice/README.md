@@ -1,52 +1,39 @@
-# JavaScript Practice
+# 03 — JavaScript Practice
 
-This folder documents my hands-on learning journey with JavaScript, from programming fundamentals to interactive webpages and practical projects.
+JavaScript is a programming language used to add behaviour to webpages. In a browser, it can respond to events, read or update the DOM, validate input and request data from APIs.
 
-# Live Demo
+## Files
 
-[To-Do List project.](https://hima-thanki.github.io/Web-Foundations-Practice/03-javascript-practice/03-todo-list.html)
-
-## Learning Objectives
-
-- Understand variables and data types.
-- Use operators and conditional statements.
-- Practise loops and functions.
-- Work with arrays and objects.
-- Manipulate the DOM to update webpage content.
-- Handle browser events and user interactions.
-- Understand modern JavaScript (ES6+).
-- Build small projects to reinforce concepts.
-
-## Topics and Exercises
-
-| Topic | Practice |
+| File | What it teaches |
 |---|---|
-| Variables | `let`, `const`, and data types |
-| Operators | Arithmetic, comparison, and logical operators |
-| Conditions | `if`, `else`, and `switch` |
-| Loops | `for`, `while`, and array iteration |
-| Functions | Parameters, return values, and arrow functions |
-| Arrays | Adding, removing, and processing values |
-| Objects | Properties, methods, and object manipulation |
-| DOM | Selecting and changing HTML elements |
-| Events | Clicks, input, and form events |
-| Modern JavaScript | Template literals, destructuring, and modules |
+| `index.html` | Loads the JavaScript fundamentals file; open the browser console to see output |
+| `01-variables.js` | Variables, data types, operators, conditions, loops, functions, arrays, objects and ES6 syntax |
+| `02-dom-practice.html` | Selects HTML elements and updates them after a button click |
+| `03-todo-list.html` | A small app using events, arrays, objects, DOM methods and local storage |
 
-## Planned Mini Projects
+## Important concepts
 
-- Number Guessing Game
-- Calculator
-- To-Do List
-- Digital Clock
-- Interactive Form Validation
+- Use `const` by default. Use `let` when a variable must be reassigned. Avoid `var` in modern examples.
+- `===` checks value and type; it is usually safer than `==`.
+- A function groups reusable instructions. Parameters receive input; `return` sends a result back.
+- Arrays store ordered collections. Objects store related values as named properties.
+- The DOM is the browser's object representation of the HTML document.
+- Events such as `click`, `input` and `submit` let JavaScript respond to users.
+- `localStorage` stores strings in the browser. Use `JSON.stringify()` and `JSON.parse()` for arrays or objects.
 
-## Learning Method
+## Run the examples
 
-Learn → Code → Practise → Debug → Document → Build
+Open `index.html` or either exercise HTML file in a browser. For `01-variables.js`, press `F12`, select **Console**, and read the output.
 
-## Learning Resources
+## Practise
 
-- [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+1. Change the developer name and add another skill.
+2. Write a function that converts Celsius to Fahrenheit.
+3. Use `filter()` to select numbers greater than 10.
+4. Add a second button to the DOM exercise that resets the message.
+5. Extend the To-Do List with an edit feature.
+
+## Learning resources
+
+- [MDN — JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 - [JavaScript.info](https://javascript.info/)
-
-This folder will be updated as I complete exercises and projects.
