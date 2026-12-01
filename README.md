@@ -1,52 +1,59 @@
-# Web Foundations Practice
+# Web Developer Fundamentals & Practice
 
-My hands-on learning journey in web development, covering HTML, CSS, JavaScript, responsive design, and beginner-friendly projects.
+A hands-on learning repository for understanding web development fundamentals through readable code, comments, exercises and small projects.
 
-## About This Repository
+## Purpose
 
-This repository documents my practical learning as I build a strong foundation in front-end web development. It includes code examples, exercises, and small projects created while learning and practising.
+This repository is a learning workspace. Each example is written to be easy to read and modify. Comments explain **why** an element or instruction is used, not just what it is called.
 
-## Learning Goals
+## Learning path
 
-- Build well-structured web pages using HTML5.
-- Style modern, responsive websites using CSS3.
-- Understand JavaScript fundamentals and DOM manipulation.
-- Practise responsive layouts for desktop, tablet, and mobile.
-- Learn Git and GitHub version control.
-- Build interactive mini-projects using HTML, CSS, and JavaScript.
-- Document my progress and publish working projects.
+1. **HTML** — page structure, text, links, lists, forms and semantic elements.
+2. **CSS** — selectors, cascade, box model, Flexbox, Grid, responsive layouts and states.
+3. **JavaScript** — variables, data types, operators, conditions, loops, functions, arrays, objects, DOM and events.
+4. **Mini-projects** — combine the fundamentals in small working pages.
 
-## Repository Structure
+## Repository structure
 
-| Folder | Description |
-|---|---|
-| `01-html-practice/` | HTML elements, page structure, links, images, and forms |
-| `02-css-practice/` | Styling, layouts, Flexbox, Grid, and responsive design |
-| `03-javascript-practice/` | JavaScript fundamentals, functions, arrays, and DOM |
-| `04-mini-projects/` | Small projects combining HTML, CSS, and JavaScript |
-| `05-final-project/` | A responsive personal portfolio website |
+```text
+01-html-practice/          HTML page and profile-card exercise
+02-css-practice/           CSS concepts demonstrated in one practice page
+03-javascript-practice/    JavaScript examples, DOM exercise and To-Do List
+```
 
-## Projects
+## How to run the examples
 
-Projects will be added as I complete them.
+- Install [Visual Studio Code](https://code.visualstudio.com/) and open this folder.
+- Open any `.html` file in a browser. The examples do not require a build tool or package installation.
+- For a better editing experience, use the VS Code **Live Server** extension if you have it installed. It is optional.
+- To run `01-variables.js`, open `03-javascript-practice/index.html` in a browser and open Developer Tools → Console (usually `F12`).
 
-- **Personal Web Page** — Practising HTML structure and CSS styling.
-- **To-Do List** — Practising JavaScript events and DOM manipulation.
-- **Personal Portfolio** — Combining HTML, CSS, and JavaScript in a responsive website.
+## How to study each file
+
+1. Read the comments before changing the code.
+2. Run the page and observe what it does.
+3. Change one value or element at a time.
+4. Predict the result before refreshing the page.
+5. Try the exercises in the folder README.
+
+## Projects included
+
+- Personal learning webpage
+- Developer profile card
+- CSS practice lab
+- JavaScript DOM message changer
+- To-Do List with browser local storage
 
 ## Technologies
 
-- HTML5
-- CSS3
-- JavaScript
-- Git and GitHub
+HTML5 · CSS3 · JavaScript (ES6+) · Git · GitHub
 
-## Learning Method
+## Learning principle
 
-**Learn → Practise → Build → Document → Improve**
+**Understand → Read → Run → Modify → Practise → Document**
 
-This repository is a work in progress. I will continue updating it as I learn new concepts and complete projects.
+> This repository demonstrates learning and practice. Only list technologies as skills on a CV when you can explain and use them independently.
 
 ## Author
 
-GitHub: [Hima-Thanki](https://github.com/Hima-Thanki)
+[Hima-Thanki on GitHub](https://github.com/Hima-Thanki)
