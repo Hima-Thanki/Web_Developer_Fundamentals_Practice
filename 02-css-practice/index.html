@@ -1,63 +1,65 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS Practice</title>
+    <meta name="description" content="An interactive-looking static practice page demonstrating core CSS layout concepts.">
+    <title>CSS Practice Lab</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
+    <header class="site-header">
         <h1>CSS Practice Lab</h1>
-        <p>Learning CSS through practical exercises</p>
+        <p>Learn how CSS selectors, spacing and layouts work.</p>
     </header>
 
     <main class="container">
-        <section id="selectors">
+        <section id="selectors" class="demo-section">
             <h2>1. CSS Selectors</h2>
-            <p class="highlight">This paragraph uses a CSS class.</p>
-            <p>This paragraph uses an element selector.</p>
-            <button class="button">Practice Button</button>
+            <p class="highlight">This paragraph is selected by a class selector.</p>
+            <p>This paragraph receives the general paragraph styles.</p>
+            <button class="demo-button" type="button">Example button</button>
+            <p class="small-note">The button is for styling practice; it does not perform an action.</p>
         </section>
 
-        <section id="box-model">
+        <section id="box-model" class="demo-section">
             <h2>2. CSS Box Model</h2>
-            <div class="box">Content, Padding, Border and Margin</div>
+            <p>Inspect this box with Developer Tools. Notice its content, padding, border and margin.</p>
+            <div class="box-model-demo">Content area inside the box</div>
         </section>
 
-        <section id="flexbox">
+        <section id="flexbox" class="demo-section">
             <h2>3. Flexbox</h2>
+            <p>These items share the available space in a row. The layout changes on smaller screens.</p>
             <div class="flex-container">
-                <div class="item">HTML</div>
-                <div class="item">CSS</div>
-                <div class="item">JavaScript</div>
+                <div class="flex-item">HTML</div>
+                <div class="flex-item">CSS</div>
+                <div class="flex-item">JavaScript</div>
             </div>
         </section>
 
-        <section id="grid">
+        <section id="grid" class="demo-section">
             <h2>4. CSS Grid</h2>
+            <p>Grid arranges these cards in rows and columns.</p>
             <div class="grid-container">
                 <div class="grid-item">Grid 1</div>
                 <div class="grid-item">Grid 2</div>
                 <div class="grid-item">Grid 3</div>
                 <div class="grid-item">Grid 4</div>
+                <div class="grid-item">Grid 5</div>
+                <div class="grid-item">Grid 6</div>
             </div>
         </section>
 
-        <section id="responsive">
-            <h2>5. Responsive Design</h2>
-            <p>This layout adapts to different screen sizes.</p>
-        </section>
-
-        <section id="effects">
-            <h2>6. Hover Effects</h2>
-            <button class="button">Move your mouse over me</button>
+        <section id="states" class="demo-section">
+            <h2>5. Hover and Focus States</h2>
+            <p>Move the pointer over the link, or use the Tab key to focus it.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">Read the MDN CSS guide</a>
         </section>
     </main>
 
-    <footer class="footer">
-        <p>My Web Development Learning Journey</p>
+    <footer class="site-footer">
+        <p>CSS Practice Lab · Part of Web Developer Fundamentals Practice</p>
     </footer>
 </body>
 </html>

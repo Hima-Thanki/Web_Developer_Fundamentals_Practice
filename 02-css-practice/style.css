@@ -1,173 +1,169 @@
-
-/* =========================
-   1. Global Styles
-========================= */
+/* 1. GLOBAL RESET AND BASE STYLES */
 * {
-    box-sizing: border-box;
+    box-sizing: border-box; /* Include padding and border in an element's declared width. */
 }
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    color: #172033;
-    background: #f4f7fb;
+    padding: 24px;
+    font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
+    color: #172033;
+    background: #f3f6fb;
 }
 
-.header {
-    padding: 40px 20px;
-    text-align: center;
-    color: white;
-    background: linear-gradient(135deg, #155eef, #176b3a);
-}
-
-.header h1 {
-    margin: 0 0 10px;
-    font-size: 36px;
-}
-
-.header p {
-    margin: 0;
-}
-
-/* =========================
-   2. Main Container
-========================= */
-.container {
-    width: 90%;
+/* 2. PAGE WIDTH AND HEADER */
+.site-header,
+.container,
+.site-footer {
+    width: 100%;
     max-width: 1000px;
-    margin: 35px auto;
+    margin-right: auto;
+    margin-left: auto;
 }
 
-section {
-    margin-bottom: 25px;
-    padding: 25px;
-    background: white;
+.site-header {
+    margin-bottom: 22px;
+    padding: 28px;
+    color: #ffffff;
+    background: #174ea6;
+    border-radius: 12px;
+}
+
+.site-header h1 {
+    margin-top: 0;
+}
+
+/* 3. ELEMENT AND CLASS SELECTORS */
+.demo-section {
+    margin-bottom: 20px;
+    padding: 24px;
+    background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(23, 32, 51, 0.05);
 }
 
-section h2 {
+.demo-section h2 {
     margin-top: 0;
-    color: #155eef;
+    color: #174ea6;
 }
 
-/* =========================
-   3. CSS Selectors
-========================= */
 .highlight {
     padding: 12px;
-    color: #176b3a;
+    color: #14532d;
     background: #e8f7ee;
-    border-left: 4px solid #176b3a;
+    border-left: 4px solid #238653;
 }
 
-/* =========================
-   4. CSS Box Model
-========================= */
-.box {
-    margin: 20px 0;
-    padding: 25px;
-    border: 3px solid #155eef;
-    border-radius: 8px;
+.demo-button {
+    padding: 10px 16px;
+    color: #ffffff;
+    background: #174ea6;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.demo-button:hover {
+    background: #103b80;
+}
+
+.small-note {
+    color: #657187;
+    font-size: 13px;
+}
+
+/* 4. BOX MODEL: margin is outside; padding is inside the border. */
+.box-model-demo {
+    width: 100%;
+    max-width: 420px;
+    margin: 24px auto; /* Space outside the border. */
+    padding: 24px; /* Space between content and border. */
+    border: 5px solid #174ea6;
     background: #edf4ff;
     text-align: center;
 }
 
-/* =========================
-   5. Flexbox
-========================= */
+/* 5. FLEXBOX: a one-dimensional layout. */
 .flex-container {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 15px;
+    align-items: stretch;
+    gap: 12px;
 }
 
-.item {
-    flex: 1;
-    padding: 20px 10px;
-    color: white;
-    background: #155eef;
-    border-radius: 8px;
+.flex-item {
+    flex: 1; /* Each item grows equally to fill the row. */
+    padding: 22px 12px;
+    color: #ffffff;
     text-align: center;
-    font-weight: bold;
+    font-weight: 700;
+    background: #16734b;
+    border-radius: 8px;
 }
 
-/* =========================
-   6. CSS Grid
-========================= */
+/* 6. GRID: three equal columns and automatic rows. */
 .grid-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
 }
 
 .grid-item {
-    padding: 20px;
-    color: white;
-    background: #176b3a;
-    border-radius: 8px;
+    padding: 22px 12px;
+    color: #ffffff;
     text-align: center;
-    font-weight: bold;
-}
-
-/* =========================
-   7. Buttons and Hover Effects
-========================= */
-.button {
-    padding: 12px 20px;
-    border: none;
+    background: #5b4bb7;
     border-radius: 8px;
-    color: white;
-    background: #155eef;
-    font-size: 15px;
-    cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.button:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 14px rgba(21, 94, 239, 0.25);
+/* 7. LINK STATES: hover for pointer users; focus-visible for keyboard users. */
+a {
+    color: #174ea6;
 }
 
-/* =========================
-   8. Footer
-========================= */
-.footer {
-    padding: 20px;
+a:hover {
+    color: #0d3473;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+.site-footer {
+    padding: 12px;
+    color: #657187;
     text-align: center;
-    color: #526078;
 }
 
-/* =========================
-   9. Responsive Design
-========================= */
-@media (max-width: 600px) {
-    .header h1 {
-        font-size: 28px;
+/* 8. RESPONSIVE DESIGN: change layout when the viewport becomes narrower. */
+@media (max-width: 700px) {
+    body {
+        padding: 16px;
     }
 
-    .container {
-        width: 92%;
-        margin: 20px auto;
+    .grid-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
     }
 
-    section {
+    .site-header,
+    .demo-section {
         padding: 18px;
     }
 
     .flex-container {
-        flex-direction: column;
-        align-items: stretch;
+        flex-direction: column; /* Stack Flexbox items vertically on narrow screens. */
     }
 
     .grid-container {
         grid-template-columns: 1fr;
-    }
-
-    .item {
-        width: 100%;
     }
 }

@@ -1,48 +1,33 @@
-# CSS Practice
+# 02 — CSS Practice
 
-This folder documents my hands-on learning journey with CSS, from basic styling to modern, responsive web layouts.
+CSS (Cascading Style Sheets) controls the presentation of HTML: colours, spacing, typography, layout and responsive behaviour.
 
-# Live Demo
+## Files
 
-[View the Developer Profile Card](https://hima-thanki.github.io/Web-Foundations-Practice/02-css-practice/)
+- `index.html` — labelled examples of CSS concepts.
+- `style.css` — selectors, box model, Flexbox, Grid, pseudo-classes and media queries.
 
-## Learning Objectives
+## Concepts demonstrated
 
-- Understand CSS syntax, selectors, and specificity.
-- Practise colors, typography, and backgrounds.
-- Understand the CSS box model.
-- Build layouts using Flexbox and CSS Grid.
-- Create responsive webpages using media queries.
-- Add hover effects and transitions.
-- Write clean, reusable CSS.
-
-## Topics and Exercises
-
-| Topic | Practice |
+| Concept | Meaning |
 |---|---|
-| CSS Selectors | Element, class, and ID selectors |
-| Colors and Typography | Colors, fonts, and text styling |
-| Box Model | Margin, padding, borders, and sizing |
-| Flexbox | Alignment and spacing |
-| CSS Grid | Rows, columns, and layouts |
-| Responsive Design | Media queries and flexible layouts |
-| Effects | Hover states and transitions |
+| Selector | Chooses which HTML elements receive a style |
+| Declaration | A property and value, such as `color: navy;` |
+| Cascade | Rules are resolved using origin, importance, specificity and source order |
+| Box model | Content, padding, border and margin |
+| Flexbox | One-dimensional layout along a row or column |
+| Grid | Two-dimensional layout using rows and columns |
+| Media query | Applies styles when a condition, such as viewport width, matches |
+| Pseudo-class | Styles a state, such as `:hover` or `:focus-visible` |
 
-## Planned Mini Projects
+## Practise
 
-- Profile Card
-- Responsive Navigation Bar
-- Flexbox Layout
-- CSS Grid Gallery
-- Responsive Landing Page
+1. Change the colour of the page heading.
+2. Change the Flexbox direction to `column` and observe the result.
+3. Change the Grid from three columns to two.
+4. Resize the browser and observe the media queries.
+5. Use browser Developer Tools to inspect the box model.
 
-## Learning Method
+## Learning resource
 
-Learn → Practise → Experiment → Document → Build
-
-## Learning Resources
-
-- [MDN CSS Guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)
-- [W3Schools CSS Tutorial](https://www.w3schools.com/css/)
-
-This folder will be updated as I complete CSS exercises and projects.
+[MDN — CSS: Styling the web](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)
